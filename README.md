@@ -309,7 +309,7 @@
 
 <p style="color: #8b949e; font-size: 14px;">
 
-✨ **MastaDev** | Last updated: <b style="color: #b6a891;">January 1 - 2027</b>
+✨ **MastaDev** | Last updated: <b style="color: #b6a891;">January 2 - 2027</b>
 
 </p>
 
